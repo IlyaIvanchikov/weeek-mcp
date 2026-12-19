@@ -1,0 +1,48 @@
+name: Bug report / Ошибка
+description: A tool fails or does the wrong thing. Можно писать по-русски.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never paste your `WEEEK_API_TOKEN`** — not here, not in logs.
+        Спасибо! **Не вставляйте сюда свой `WEEEK_API_TOKEN`** — ни в текст, ни в логи.
+  - type: input
+    id: version
+    attributes:
+      label: Server version / Версия сервера
+      description: Ask your assistant to call `weeek_version`, or run `npm view weeek-mcp-smart version`.
+      placeholder: "1.0.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client / Клиент
+      options:
+        - Claude Desktop (.mcpb)
+        - Claude Code
+        - Cursor
+        - Other / Другой
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool / Инструмент
+      placeholder: weeek_create_task
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / Что произошло
+      description: The arguments the tool got and the error or result it returned. Remove personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / Что ожидали
+    validations:
+      required: true

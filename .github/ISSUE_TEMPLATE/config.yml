@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or feedback / Вопрос или отзыв
+    url: https://github.com/IlyaIvanchikov/weeek-mcp/discussions
+    about: How do I…? How do you use it? Ask or share in Discussions. Можно по-русски.

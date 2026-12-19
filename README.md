@@ -1,5 +1,7 @@
 # weeek-mcp-smart
 
+**English** · [Русский](./README.ru.md)
+
 [![npm version](https://img.shields.io/npm/v/weeek-mcp-smart.svg)](https://www.npmjs.com/package/weeek-mcp-smart)
 [![npm downloads](https://img.shields.io/npm/dm/weeek-mcp-smart.svg)](https://www.npmjs.com/package/weeek-mcp-smart)
 [![CI](https://github.com/IlyaIvanchikov/weeek-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/IlyaIvanchikov/weeek-mcp/actions/workflows/test.yml)
@@ -123,6 +125,14 @@ Upgrading from 0.5.0: the default toolset grew from 12 tools to 24 in 0.6.0 (plu
 WEEEK_TOOLSETS=tasks,crm npx -y weeek-mcp-smart   # add the CRM
 WEEEK_TOOLSETS=all npx -y weeek-mcp-smart         # everything
 ```
+
+## Feedback
+
+- **Something broken?** [Open a bug report](https://github.com/IlyaIvanchikov/weeek-mcp/issues/new?template=bug_report.yml).
+- **Missing something?** [Suggest an idea](https://github.com/IlyaIvanchikov/weeek-mcp/issues/new?template=feature_request.yml).
+- **A question, or a story of how you use it?** [Start a discussion](https://github.com/IlyaIvanchikov/weeek-mcp/discussions).
+
+English or Russian, both are fine.
 
 ## Development
 

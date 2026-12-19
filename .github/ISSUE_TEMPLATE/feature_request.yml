@@ -1,0 +1,16 @@
+name: Idea / Идея
+description: Something you want the server to do. Можно писать по-русски.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do? / Что вы хотите сделать?
+      description: Describe the job in WEEEK, not the tool. For example "a weekly report of the time I tracked".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? / Как вы делаете это сейчас?
+      description: Optional. Which tools you call now, or what you do by hand.
